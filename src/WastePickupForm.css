@@ -1,0 +1,372 @@
+/* WastePickupForm.css */
+
+.form-container {
+  position: relative;
+  min-height: 100vh;
+  overflow: hidden;
+  color: white;
+}
+
+.bg-video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover; 
+  z-index: -1;       
+}
+
+.form-title {
+  text-align: center;
+  font-size: 50px;
+  font-weight: bold;
+  color: #ffffff; /* very soft pastel green */
+  margin-bottom: 20px;
+
+}
+
+/* Labels */
+.form-label {
+  display: block;
+  font-size: 20px;
+  margin-bottom: 10px;
+  color: #ffffff;
+}
+
+.form-input {
+  width: 95% !important;
+}
+
+.form-box {
+  position: relative;  
+  max-width: 700px;
+  margin: auto;
+  padding: 25px;
+  border-radius: 15px;
+  background: rgba(0, 0, 0, 0.2); 
+  box-shadow: 
+    0 0 10px #00ff66,
+    0 0 20px #00ff66,
+    0 0 40px #00ff66;
+}
+
+.category-container {
+  background: rgb(255, 255, 255);
+  padding: 20px;
+  border-radius: 12px;
+  border: 2px solid #1ec40ec7; 
+  margin-top: 10px;
+  color: black;
+  box-shadow: 0 0 10px #020303,
+}
+
+.category-container label {
+  color: black;
+  font-weight: 500;
+}
+
+.category-container input {
+  margin-right: 15px;
+}
+
+.category-container input[type="radio"] {
+  accent-color: rgb(10, 148, 10);
+}
+
+/* Buttons */
+.btn {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  font-size: 17px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.btn-green {
+  background: #ffffff;
+  color: rgb(0, 0, 0);
+}
+
+.btn-green:hover {
+  background: #54ec54;
+}
+
+/* Waste Selection Buttons */
+.type-btn {
+  padding: 12px;
+  width: 100%;
+  margin-top: 10px;
+  border: 2px solid #00ff88;
+  border-radius: 10px;
+  background: #111;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.type-btn.active {
+  background: #00cc66;
+  border-color: white;
+  color: black;
+}
+
+/* Map Container */
+@media (min-width: 768px) {
+  .map-box {
+    height: 400px;
+  }
+}
+
+/* Map Modal - Modern Glass Design */
+.map-modal {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 90%;
+  max-width: 600px;
+  height: 420px;
+  z-index: 999;
+
+  /* Glassmorphism background */
+  background: rgba(75, 125, 83, 0.55);
+  backdrop-filter: blur(12px);
+
+  border-radius: 20px;
+  padding: 18px;
+
+  display: flex;
+  flex-direction: column;
+
+  /* Subtle glowing border */
+  border: 2px solid rgba(0, 0, 0, 0.15);
+    box-shadow: 
+    0 0 10px #00ff66,
+    0 0 20px #00ff66,
+    0 0 40px #00ff66;
+
+  animation: mapPop 0.50s ease-out;
+}
+
+/* Smooth pop-in animation */
+@keyframes mapPop {
+  from {
+    transform: translate(-50%, -50%) scale(0.93);
+    opacity: 0;
+  }
+  to {
+    transform: translate(-50%, -50%) scale(1);
+    opacity: 1;
+  }
+}
+
+
+.contact-section {
+  margin-top: 30px;
+  padding: 20px;
+  background: rgba(0,0,0,0.3);
+  border-radius: 12px;
+  border: 2px solid #00ff88;
+}
+
+.contact-title {
+  font-size: 24px;
+  color: #00ff88;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.contact-text {
+  font-size: 16px;
+  color: #d7ebde;
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.contact-list {
+  list-style: none;
+  padding: 0;
+  text-align: center;
+}
+
+.contact-list li {
+  margin: 8px 0;
+  font-size: 16px;
+}
+
+.contact-list a {
+  color: #00cc66;
+  text-decoration: none;
+}
+
+.contact-list a:hover {
+  color: #00ff88;
+  text-decoration: underline;
+}
+
+/* Confirmation grid */
+.confirmation-box {
+  margin-top: 10px;
+}
+.confirmation-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 8px;
+  text-align: left;
+}
+
+/* small responsiveness */
+@media (min-width: 720px) {
+  .confirmation-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+
+
+/* ---------------- PREFIX INPUT (+91) ---------------- */
+.input-with-prefix {
+  display: flex;
+  width: 100%;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid #00ff66;
+  background: #000000;
+}
+
+.input-with-prefix span {
+  background: #00ff66;
+  padding: 12px 14px;
+  font-weight: bold;
+  color: #ffffff;
+  white-space: nowrap;
+}
+
+.input-with-prefix input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  outline: none;
+  padding: 12px;
+  font-size: 16px;
+  color: white;
+}
+
+
+/* Inputs */
+.form-input,
+.form-textarea,
+.form-file,
+.form-datetime {
+  width: 95%;
+  padding: 20px;
+  border-radius: 8px;
+  border: 2px solid #3ad80a;
+  background: #111;
+  color: white;
+  margin-bottom: 5px;
+}
+
+
+.btn-white {
+  background-color: white;
+  color: black;
+  transition: 0.3s ease;
+}
+
+.btn-white:hover {
+  background-color: #1cede6;
+  color: black;
+}
+
+
+.btn-green {
+  background-color: white;
+  color: black;
+  transition: 0.3s ease;
+}
+
+.btn-green:hover {
+  background-color: #14d214; /* Light green hover */
+  color: black;
+}
+
+/* ensure form inputs always full width inside grids */
+.form-input {
+  width: 100% !important;
+  box-sizing: border-box;
+  padding: 12px 14px; /* default padding */
+}
+
+/* wrapper ensures icon placement doesn't disturb layout */
+.date-wrapper,
+.time-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+/* Date input: calendar icon on the right */
+.date-input {
+  padding-right: 44px; /* space for icon */
+  padding-left: 14px;
+}
+
+/* Time input: clock icon on the left */
+.time-input {
+  padding-left: 14px; /* space for icon */
+  padding-right: 14px;
+}
+
+/* small decorative icon on the right for date */
+.date-wrapper::after {
+  content: "";
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 20px;
+  height: 20px;
+  pointer-events: none;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%2300ff88'><path d='M7 10h5v5H7z' opacity='0'/><path d='M19 4h-1V2h-2v2H8V2H6v2H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zM5 20V9h14v11H5z'/></svg>");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  opacity: 0.95;
+}
+
+/* small decorative icon on the left for time */
+.time-wrapper::before {
+  content: "";
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 20px;
+  height: 20px;
+  pointer-events: none;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%2300ff88'><path d='M12 1a11 11 0 1 0 11 11A11.013 11.013 0 0 0 12 1zm1 12.59V7h-2v6.59l5 3V17z'/></svg>");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  opacity: 0.95;
+}
+
+/* ensure icon doesn't overlap errors on small widths */
+.date-wrapper > div, .time-wrapper > div {
+  display: block;
+}
+
+/* responsive tweak: on very small screens keep stacked */
+@media (max-width: 520px) {
+  .form-container .form-box div[style*="grid-template-columns"] {
+    grid-template-columns: 1fr !important;
+  }
+  .date-input { padding-right: 14px; }
+  .time-input { padding-left: 14px; }
+  .date-wrapper::after, .time-wrapper::before { display: none; }
+}
